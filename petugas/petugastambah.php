@@ -1,3 +1,20 @@
+<?php
+    require_once('../koneksidb.php');
+
+    if(isset($_POST['btnsimpan']) == 'btnsimpan') {
+        $KodePetugas = trim($_POST['KodePetugas']);
+        $Nama = trim($_POST['Nama']);
+        $Jabatan = trim($_POST['Jabatan']);
+        $Password = trim($_POST['Password']);
+
+        $query_sql = "INSERT INTO tb_petugas (KodePetugas, Nama, Jabatan, Password) VALUES ('$KodePetugas', '$Nama', '$Jabatan', '$Password')";
+        $sql = mysqli_query($koneksidb, $query_sql) or die(mysqli_error($koneksidb));
+        if ($sql) {
+            echo "<script>alert('Data berhasil disimpan'); window.location.href='petugas.php';</script>";
+        }
+    }
+?>
+
 <!doctype html>
 <html lang="en">
   <head>

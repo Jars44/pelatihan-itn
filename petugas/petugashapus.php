@@ -1,6 +1,7 @@
 <?php
   require_once('../koneksidb.php');
 
+  $koneksidb = $_GET['koneksidb'];
   $KodePetugas = $_GET['id'];
   $query_sql = "DELETE FROM tb_petugas where KodePetugas=$KodePetugas";
   $sql = mysqli_query($koneksidb, $query_sql) or die(mysqli_error($koneksidb));

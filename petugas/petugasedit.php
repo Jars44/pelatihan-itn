@@ -1,3 +1,24 @@
+<?php
+    require_once('../koneksidb.php');
+
+    if(isset($_POST['btnsimpan']) == 'btnsimpan') {
+        $KodePetugas = trim($_POST['KodePetugas']);
+        $Nama = trim($_POST['Nama']);
+        $Jabatan = trim($_POST['Jabatan']);
+
+        $query_sql = "UPDATE tb_petugas SET Nama = '$Nama', Jabatan = '$Jabatan' WHERE KodePetugas = '$KodePetugas'";
+        $sql = mysqli_query($koneksidb, $query_sql) or die(mysqli_error($koneksidb));
+        if ($sql) {
+            echo "<script>alert('Data berhasil disimpan'); window.location.href='petugas.php';</script>";
+        }
+    }
+
+    $KodePetugas = $_GET['id'];
+    $query_sql = "SELECT * FROM tb_petugas WHERE KodePetugas = '$KodePetugas'";
+    $totaldata = mysqli_info($koneksidb, $query_sql) or die(mysqli_error($koneksidb());
+    $data = mysqli_fetch_assoc($sql);
+?>
+
 <!doctype html>
 <html lang="en">
 
