@@ -1,3 +1,9 @@
+<?php
+    require_once('koneksidb.php');
+    $query_sql = "SELECT * FROM tb_petugas";
+    $sql = mysqli_query($koneksidb, $query_sql) or die(mysqli_error($koneksidb));
+?>
+
 <!doctype html>
 <html lang="en">
 

@@ -19,7 +19,7 @@
                 <label for="KodePetugas">Kode Petugas: </label>
                 <input type="text" disabled value="<?php echo $data['KodePetugas']; ?>" name="KodePetugas"
                     class="form-control">
-                <input type="hidden" value="<?php echo ['KodePetugas']; ?>" name="KodePetugas" class="form-control">
+                <input type="hidden" value="<?php echo $data['KodePetugas']; ?>" name="KodePetugas" class="form-control">
             </div>
             <div class="form-group">
                 <label for="Nama">Nama: </label>
