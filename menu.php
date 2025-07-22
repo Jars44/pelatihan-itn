@@ -23,19 +23,19 @@
             <a class="nav-link" href="petugas/petugas.php">Petugas</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/barang.php">Barang</a>
+            <a class="nav-link" href="barang/barang.php">Barang</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/pelanggan.php">Pelanggan</a>
+            <a class="nav-link" href="pelanggan/pelanggan.php">Pelanggan</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/supplier.php">Supplier</a>
+            <a class="nav-link" href="supplier/supplier.php">Supplier</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/barangmasuk.php">Masuk</a>
+            <a class="nav-link" href="barangmasuk/barangmasuk.php">Masuk</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/barangkeluar.php">Keluar</a>
+            <a class="nav-link" href="barangkeluar/barangkeluar.php">Keluar</a>
           </li>
         </ul>
         <form class="d-flex" role="search">

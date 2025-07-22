@@ -59,7 +59,7 @@
                 <button class="btn btn-danger" type="Reset">Reset
                     <i class="ace-icon fa fa-signal"></i>
                 </button>
-                <a href="petugas.php"><button class="btn btn-primary" type="button">Data Supplier
+                <a href="supplier.php"><button class="btn btn-primary" type="button">Data Supplier
                     <i class="ace-icon fa fa-signal"></i>
                 </button></a>
             </div>
