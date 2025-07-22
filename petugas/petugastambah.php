@@ -20,7 +20,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
+    <title>Aplikasi Persedian</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
   </head>
   <body>
@@ -35,15 +35,15 @@
                     <input type="text" required name="KodePetugas" class="form-control">
                 </div>
                 <div class="form=group">
-                    <label for="KodePetugas">Nama: </label>
+                    <label for="Nama">Nama: </label>
                     <input type="text" required name="Nama" class="form-control">
                 </div>
                 <div class="form=group">
-                    <label for="KodePetugas">Jabatan: </label>
+                    <label for="Jabatan">Jabatan: </label>
                     <input type="text" required name="Jabatan" class="form-control">
                 </div>
                 <div class="form=group">
-                    <label for="KodePetugas">Password: </label>
+                    <label for="Password">Password: </label>
                     <input type="password" required name="Password" class="form-control">
                 </div>
 
