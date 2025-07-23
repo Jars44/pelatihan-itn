@@ -31,7 +31,7 @@ $data = mysqli_fetch_assoc($sql);
   <?php require_once('../menu.php'); ?>
 
   <div class="container">
-    <h2>Data Supllier</h2>
+    <h2>Data Supplier</h2>
     <a href="suppliertambah.php">
       <button class="btn btn-primary mb-3" type="button">Tambah Supplier</button>
     </a>

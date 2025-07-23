@@ -1,6 +1,6 @@
 <?php
 require_once('../koneksidb.php');
-$query_sql = "SELECT * FROM tb_pelanggan";
+$query_sql = "SELECT * FROM tb_barang_masuk";
 $sql = mysqli_query($koneksidb, $query_sql);
 $jumlah_data = mysqli_num_rows($sql);
 $data = mysqli_fetch_assoc($sql);
@@ -15,12 +15,12 @@ $data = mysqli_fetch_assoc($sql);
   <meta name="author" content="">
   <link rel="icon" href="docs/4.0/assets/img/favicons/favicon.ico">
 
-  <title>Supplier</title>
+  <title>Barang Masuk</title>
 
   <link rel="canonical" href="https://getbootstrap.com/docs/4.0/examples/navbar-static/">
 
   <!-- Bootstrap core CSS -->
-  <link href="../../css/bootstrap.min.css" rel="stylesheet">
+  <link href="  ../../css/bootstrap.min.css" rel="stylesheet">
 
   <!-- Custom styles for this template -->
   <link href="navbar-top.css" rel="stylesheet">
@@ -31,19 +31,19 @@ $data = mysqli_fetch_assoc($sql);
   <?php require_once('../menu.php'); ?>
 
   <div class="container">
-    <h2>Data Pelanggan</h2>
-    <a href="pelanggantambah.php">
-      <button class="btn btn-primary mb-3" type="button">Tambah Pelanggan</button>
-    </a>
+    <h2>Data Barang Masuk</h2>
     <table class="table table-responsive table-striped table-bordered table-hover" id="dynamic-table">
       <thead>
         <tr>
           <th>No</th>
-          <th>Kode</th>
+          <th>ID</th>
+          <th>Tanggal</th>
+          <th>Kode Supplier</th>
+          <th>Kode Barang</th>
           <th>Nama</th>
-          <th>Alamat</th>
-          <th>Telp</th>
-          <th>Aksi</th>
+          <th>Jumlah</th>
+          <th>Satuan</th>
+          <th>Petugas</th>
         </tr>
       </thead>
       <tbody>
@@ -54,15 +54,19 @@ $data = mysqli_fetch_assoc($sql);
                 ?>
         <tr>
           <td><?php echo $no++; ?></td>
-          <td><?php echo $data['KodePelanggan']; ?></td>
+          <td><?php echo $data['Id']; ?></td>
+          <td><?php echo $data['Tanggal']; ?></td>
+          <td><?php echo $data['KodeSupplier']; ?></td>
+          <td><?php echo $data['KodeBarang']; ?></td>
           <td><?php echo $data['Nama']; ?></td>
-          <td><?php echo $data['Alamat']; ?></td>
-          <td><?php echo $data['Telp']; ?></td>
+          <td><?php echo $data['Jumlah']; ?></td>
+          <td><?php echo $data['Satuan']; ?></td>
+          <td><?php echo $data['Petugas']; ?></td>
           <td>
-            <a href="pelangganedit.php?id=<?php echo $data['KodePelanggan']; ?>">
+            <a href="masukedit.php?id=<?php echo $data['KodeBarang']; ?>">
               <button class="btn btn-warning btn-sm">Edit</button>
             </a>
-            <a href="pelangganhapus.php?id=<?php echo $data['KodePelanggan']; ?>">
+            <a href="pelangganhapus.php?id=<?php echo $data['KodeBarang']; ?>">
               <button class="btn btn-danger btn-sm">Hapus</button>
             </a>
           </td>

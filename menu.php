@@ -32,10 +32,10 @@
             <a class="nav-link" href="\aplikasi_persedian\supplier\supplier.php">Supplier</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="\aplikasi_persedian\masuk\barangmasuk.php">Masuk</a>
+            <a class="nav-link" href="\aplikasi_persedian\masuk\masuk.php">Masuk</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="\aplikasi_persedian\keluar\barangkeluar.php">Keluar</a>
+            <a class="nav-link" href="\aplikasi_persedian\keluar\keluar.php">Keluar</a>
           </li>
         </ul>
         <form class="d-flex" role="search">
