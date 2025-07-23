@@ -12,7 +12,7 @@
 <body>
   <nav class="navbar navbar-expand-lg bg-body-tertiary bg-dark border-bottom border-body" data-bs-theme="dark">
     <div class=" container-fluid">
-      <a class="navbar-brand" href="#">Home</a>
+      <a class="navbar-brand" href="\aplikasi_persedian\index.php">Home</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
         aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
@@ -20,22 +20,22 @@
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link" href="petugas/petugas.php">Petugas</a>
+            <a class="nav-link" href="\aplikasi_persedian\petugas\petugas.php">Petugas</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="barang/barang.php">Barang</a>
+            <a class="nav-link" href="\aplikasi_persedian\barang\barang.php">Barang</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="pelanggan/pelanggan.php">Pelanggan</a>
+            <a class="nav-link" href="\aplikasi_persedian\pelanggan\pelanggan.php">Pelanggan</a>
+          </li>
+          <li class=" nav-item">
+            <a class="nav-link" href="\aplikasi_persedian\supplier\supplier.php">Supplier</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="supplier/supplier.php">Supplier</a>
+            <a class="nav-link" href="\aplikasi_persedian\masuk\barangmasuk.php">Masuk</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="barangmasuk/barangmasuk.php">Masuk</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="barangkeluar/barangkeluar.php">Keluar</a>
+            <a class="nav-link" href="\aplikasi_persedian\keluar\barangkeluar.php">Keluar</a>
           </li>
         </ul>
         <form class="d-flex" role="search">
