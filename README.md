@@ -2,31 +2,33 @@
 
 > **Repo Tugas Sekolah**
 >
-> Repo ini berisi tugas sekolah dan dibuat terutama untuk coursework/pembelajaran, bukan untuk produksi.
+> Repo ini dibuat untuk keperluan tugas sekolah dan dikelola terutama untuk coursework/pembelajaran, bukan untuk penggunaan produksi.
 
 ## Deskripsi
 
-Pelatihan ITN adalah aplikasi web PHP untuk latihan/pelatihan pengelolaan data.
-Aplikasi menyediakan halaman login dan modul-modul data yang masing-masing
-memiliki halaman daftar, tambah, edit, dan hapus.
-Project ini dibuat sebagai tugas sekolah, bukan untuk produksi.
+Pelatihan ITN adalah aplikasi web PHP sederhana untuk latihan mengelola data.
+Di dalamnya ada halaman login, lalu modul-modul untuk mengolah data barang,
+pelanggan, petugas, supplier, dan masuk, dengan halaman daftar, tambah, edit,
+dan hapus di tiap modul. Saya membuat proyek ini sebagai tugas sekolah, jadi
+isinya memang saya susun untuk latihan dan keperluan belajar.
 
 ## Isi Proyek
 
-- `login.php` — halaman login, dan `index.php` sebagai halaman utama.
-- `menu.php` — menu navigasi aplikasi.
-- `barang/` — modul barang: daftar (`barang.php`), tambah (`barangtambah.php`), edit (`barangedit.php`), hapus (`baranghapus.php`).
-- `pelanggan/` — modul pelanggan: daftar (`pelanggan.php`), tambah (`pelanggantambah.php`), edit (`pelangganedit.php`), hapus (`pelangganhapus.php`).
-- `petugas/` — modul petugas: daftar (`petugas.php`), tambah (`petugastambah.php`), edit (`petugasedit.php`), hapus (`petugashapus.php`).
-- `supplier/` — modul supplier: daftar (`supplier.php`), tambah (`suppliertambah.php`), edit (`supplieredit.php`), hapus (`supplierhapus.php`).
-- `masuk/` — modul masuk: daftar (`masuk.php`), tambah (`masuktambah.php`), edit (`masukedit.php`), hapus (`masukhapus.php`).
-- `koneksidb.php` — file koneksi database yang dipakai aplikasi.
-- `style.css` — stylesheet aplikasi.
-- `testing.php` — file PHP tambahan di root project.
+- `login.php`: halaman login aplikasi.
+- `index.php`: halaman utama yang dibuka pengguna.
+- `menu.php`: menu navigasi aplikasi.
+- `barang/`: modul barang, berisi halaman daftar (`barang.php`), tambah (`barangtambah.php`), edit (`barangedit.php`), dan hapus (`baranghapus.php`).
+- `pelanggan/`: modul pelanggan, berisi halaman daftar (`pelanggan.php`), tambah (`pelanggantambah.php`), edit (`pelangganedit.php`), dan hapus (`pelangganhapus.php`).
+- `petugas/`: modul petugas, berisi halaman daftar (`petugas.php`), tambah (`petugastambah.php`), edit (`petugasedit.php`), dan hapus (`petugashapus.php`).
+- `supplier/`: modul supplier, berisi halaman daftar (`supplier.php`), tambah (`suppliertambah.php`), edit (`supplieredit.php`), dan hapus (`supplierhapus.php`).
+- `masuk/`: modul masuk, berisi halaman daftar (`masuk.php`), tambah (`masuktambah.php`), edit (`masukedit.php`), dan hapus (`masukhapus.php`).
+- `koneksidb.php`: file yang menghubungkan aplikasi ke database.
+- `style.css`: file stylesheet untuk tampilan aplikasi.
+- `testing.php`: file PHP lain yang ada di root proyek.
 
 ## Struktur Proyek
 
-```
+```text
 pelatihan-itn/
 ├── barang/          # modul barang (daftar, tambah, edit, hapus)
 ├── pelanggan/       # modul pelanggan (daftar, tambah, edit, hapus)
@@ -51,15 +53,10 @@ pelatihan-itn/
 
 ## Cara Menjalankan
 
-Prasyarat: PHP dengan web server PHP dan database yang terkonfigurasi
-sesuai file koneksi yang sudah ada di project (`koneksidb.php`).
+Prasyarat: PHP dengan web server PHP dan database server yang terkonfigurasi lewat file koneksi `koneksidb.php`.
 
-1. Siapkan web server PHP dan database yang dipakai aplikasi.
-2. Pastikan database sudah tersedia dan terkonfigurasi melalui file
-   koneksi yang sudah ada di repo.
-3. Jalankan aplikasi melalui web server PHP, lalu buka halaman utama
-   (`index.php`) di browser.
+Pastikan dulu database yang dipakai aplikasi sudah tersedia dan bisa dihubungkan lewat `koneksidb.php` yang sudah ada di repo. Setelah itu, jalankan aplikasi lewat web server PHP yang sudah disiapkan, lalu buka halaman utama (`index.php`) di browser.
 
 ## Lisensi
 
-Lihat [LICENSE](LICENSE) (MIT).
+Lisensi proyek ini adalah MIT. Baca berkas [LICENSE](LICENSE) untuk isi lengkapnya.

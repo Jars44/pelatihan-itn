@@ -2,8 +2,8 @@
 
 Bersikap hormat dan profesional di semua diskusi dan kontribusi.
 
-- Jangan lakukan harassment, diskriminasi, atau ujaran kebencian.
+- Jangan melecehkan, mendiskriminasi, atau mengucapkan ujaran kebencian kepada siapa pun.
 - Terima perbedaan pendapat dengan baik.
 - Fokus pada isi tugas dan kode, bukan serangan personal.
 
-Maintainer dapat menghapus konten yang melanggar dan memblokir pelanggar berulang.
+Saya bisa menghapus konten yang melanggar aturan ini dan memblokir pengguna yang mengulanginya.
