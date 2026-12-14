@@ -39,6 +39,7 @@ pelatihan-itn/
 ├── koneksidb.php    # file koneksi database
 ├── style.css        # stylesheet
 ├── testing.php
+├── .gitignore
 ├── README.md
 ├── LICENSE
 ├── CONTRIBUTING.md
